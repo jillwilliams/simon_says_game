@@ -14,7 +14,6 @@ body {
 } 
 
 .container {
-    /* border: 1px red solid; */
     color: white;
     width: 90%;
     height: 900px;
@@ -62,7 +61,6 @@ body {
     width: 100%;
     height: fit-content;
     margin-top: 260px;
-    /* border: 2px solid yellowgreen; */
 }
 
 /* the outer circle of the gameboard */
@@ -88,13 +86,8 @@ body {
     color: green;
     border: 2px black solid;
     background-color: green;
-    border-bottom-right-radius: 50px;
     cursor: pointer;
 }
-
-/* .green-light:hover {
-    background-color: #00ff00;
-} */
 
 .green-light.active {
     background-color: #00ff00;
@@ -109,10 +102,6 @@ body {
     background-color: red;
     cursor: pointer;
 }
-
-/* .red-light:hover {
-    background-color: #ff0000; 
-} */
 
 .red-light.active {
     background-color: #ff7f7f; 
@@ -133,10 +122,6 @@ body {
     cursor: pointer;
 }
 
-/* .yellow-light:hover {
-    background-color: yellow;
-} */
-
 .yellow-light.active {
     background-color: yellow;
 }
@@ -150,10 +135,6 @@ body {
     background-color: blue;
     cursor: pointer;
 }
-
-/* .blue-light:hover {
-    background-color: #0080fe;
-} */
 
 .blue-light.active {
     background-color: #0080fe;
@@ -186,12 +167,545 @@ body {
     overflow: hidden;
 }
 
-@media (max-width: 768px) {
+/* ======================================= */
+/* ipad pro 13 */
+@media screen and (max-width: 1032px) {
+    .container {
+        color: white;
+        width: 90%;
+        min-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 180px;
+        height: 180px;
+        margin: 20px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 50px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 35px;
+        margin-top: 10px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 50px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 900px;
+        height: 900px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 450px;
+        height: 450px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 450px;
+        height: 450px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 450px;
+        height: 450px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 450px;
+        height: 450px;
+        border: 1px black solid;
+    }
+    /* start game button */
     .start-game-button {
-        z-index: 1000;
-    }
-    .start-game-button:hover {
-        z-index: 1000;
-    }
+        width: 200px;
+        height: 200px;
+        position: absolute;
+        top: 350px;
+        left: 350px;
+        font-size: 40px;
+    } 
 }
 
+/* ======================================= */
+/* ipad mini */
+@media screen and (max-width: 768px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 160px;
+        height: 160px;
+        margin: 20px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 45px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 35px;
+        margin-top: 0px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 20px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 700px;
+        height: 700px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 350px;
+        height: 350px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 350px;
+        height: 350px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 350px;
+        height: 350px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 350px;
+        height: 350px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 160px;
+        height: 160px;
+        position: absolute;
+        top: 270px;
+        left: 270px;
+        font-size: 30px;
+    } 
+}
+
+/* ======================================= */
+/* iphone 16 pro max */
+@media screen and (max-width: 440px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 60px;
+        height: 60px;
+        margin: 10px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 30px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 50px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 400px;
+        height: 400px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 200px;
+        height: 200px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 200px;
+        height: 200px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 200px;
+        height: 200px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 200px;
+        height: 200px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 155px;
+        left: 155px;
+        font-size: 16px;
+    } 
+}
+
+
+/* ======================================= */
+/* galaxy z fold */
+@media screen and (max-width: 412px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 90px;
+        height: 90px;
+        margin: 10px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 30px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 25px;
+        margin-top: 0px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 20px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 380px;
+        height: 380px;
+    }
+    /* green piece */
+    .green-light {
+        width: 190px;
+        height: 190px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 190px;
+        height: 190px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 190px;
+        height: 190px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 190px;
+        height: 190px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        top: 140px;
+        left: 140px;
+        font-size: 25px;
+    } 
+}
+/* ======================================= */
+/* iphone 16 */
+@media screen and (max-width: 393px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 60px;
+        height: 60px;
+        margin: 10px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 30px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 40px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 300px;
+        height: 300px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 80px;
+        height: 80px;
+        position: absolute;
+        top: 110px;
+        left: 110px;
+        font-size: 20px;
+    } 
+}
+
+/* ======================================= */
+/* iphone se */
+@media screen and (max-width: 375px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 60px;
+        height: 60px;
+        margin: 10px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 30px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 25px;
+        margin-top: 0px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 20px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 300px;
+        height: 300px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 80px;
+        height: 80px;
+        position: absolute;
+        top: 110px;
+        left: 110px;
+        font-size: 20px;
+    } 
+}
+
+/* ======================================= */
+/* samsung galaxy */
+@media screen and (max-width: 360px) {
+    .container {
+        color: white;
+        width: 90%;
+        max-height: fit-content;
+        margin-top: 10px;
+    }
+    /* simon says images */
+    .simon-image {
+        width: 60px;
+        height: 60px;
+        margin: 15px;
+    }
+    /* text: simon says */
+    .title-div h1 {
+        font-size: 25px;
+    }
+    /* text: directions */
+    .directions h3 {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    /* the div for start button */
+    .start-button-div {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    /* the gameboard div */
+    .game-board {
+        width: 100%;
+        height: fit-content;
+        margin-top: 20px;
+    }
+    /* the outer circle of the gameboard */
+    .outer-circle {
+        width: 300px;
+        height: 300px;
+        margin: 0px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    /* green piece */
+    .green-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* red light */
+    .red-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* yellow-light */
+    .yellow-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* blue light */
+    .blue-light {
+        width: 150px;
+        height: 150px;
+        border: 1px black solid;
+    }
+    /* start game button */
+    .start-game-button {
+        width: 80px;
+        height: 80px;
+        position: absolute;
+        top: 108px;
+        left: 108px;
+        font-size: 16px;
+    } 
+}
